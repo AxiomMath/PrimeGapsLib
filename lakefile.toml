@@ -15,12 +15,17 @@ weak.linter.style.header = false
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "288f16d9a07189233a9bc5e1c143c38d1f3f4d37"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
 
 [[require]]
 name = "PrimeNumberTheoremAnd"
-git = "https://github.com/AxiomMath/PrimeNumberTheoremAnd.git"
-rev = "main"
+git = "https://github.com/kimihiro64/PrimeNumberTheoremAnd.git"
+rev = "0f15a38c619298b5cd786d39a84dd4bb8997324c"
+
+[[require]]
+name = "BombieriVinogradov"
+git = "https://github.com/kimihiro64/bombieri-vinogradov.git"
+rev = "afbcbb5959ad22f86ede6b3a53d5d396142fd32b"
 
 [[lean_lib]]
 name = "PrimeGapsCert"

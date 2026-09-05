@@ -8,6 +8,8 @@ module
 public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.NumberTheory.PrimeCounting
 
+set_option autoImplicit false
+
 /-! # The statement file
 
 This file is built by humans to act as the standard to check the main theorems against, using
