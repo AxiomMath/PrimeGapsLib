@@ -111,6 +111,9 @@ theorem certRhsWeightLocations_bound (hchecks : CertRhsFeatureKeyChecks) :
       (by simpa only [certRhsDegreeBound] using hexponent)
   simpa only using hactive
 
+-- These generated-scale declarations are kernel-checked by the build, but the
+-- `checkType` linter deterministically exhausts its heartbeat budget on them.
+@[nolint checkType]
 private theorem certRhsRawLocation (hchecks : CertRhsFeatureKeyChecks) (label : Fin 1295)
     (exponent : Fin 26)
     (hexponent : exponent.val ∈ insert 0 (certSig (certLabelSignature label)).toFinset) :
@@ -128,6 +131,7 @@ private theorem certRhsRawLocation (hchecks : CertRhsFeatureKeyChecks) (label : 
       using hbound
 
 set_option exponentiation.threshold 1000 in
+@[nolint checkType]
 private theorem certRhsRawTransitionWeight (label : Fin 1295) (exponent : ℕ)
     (hexponent : exponent ∈ insert 0 (certSig (certLabelSignature label)).toFinset) :
     (if certRhsSign label = 0 then (certRhsMagnitude label exponent : ℤ)
@@ -171,6 +175,7 @@ private theorem certRhsRawTransitionWeight (label : Fin 1295) (exponent : ℕ)
     push_cast
     ring
 
+@[nolint checkType]
 private theorem certRhsExponentSum (hchecks : CertRhsFeatureKeyChecks)
     (label : Fin 1295) (feature : Fin 1504) :
     (∑ exponent ∈ Finset.range 26,

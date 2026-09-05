@@ -6,7 +6,7 @@ Authors: Axiom Math
 module
 
 
-public import PrimeNumberTheoremAnd.Defs
+public import BombieriVinogradov.Definitions.PrimeCounting
 
 /-!
 # The Prime Counting Function in Arithmetic Progressions
@@ -204,10 +204,6 @@ end PrimeSetsZMod
 section PrimeCountingZMod
 
 namespace Real
-
-/-- The number of primes at most `x` in the residue class `a` modulo `q`. -/
-public noncomputable def primeCountingZMod (x : ℝ) (q : ℕ) (a : ZMod q) : ℕ :=
-  {p : ℕ | p.Prime ∧ (p : ZMod q) = a ∧ p ≤ x}.ncard
 
 /-- Write `π(x; q, a)` for `Real.primeCountingZMod x q a`. -/
 scoped[Real] notation "π(" x "; " q ", " a ")" => Real.primeCountingZMod x q a
